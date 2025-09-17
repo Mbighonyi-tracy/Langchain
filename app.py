@@ -1,26 +1,27 @@
-#step 1: IMPORTING LIBRARIES AND LOADING API KEYS
-import os
-from dotenv import load_dotenv, find_dotenv
-#import oue LLM
-from langchain_google_genai import GoogleGenerativeAI
+# #part one
+# from config import  load_google_llm
+# llm=load_google_llm()
+# print(f"my llm model is:{llm}")
 
-load_dotenv(find_dotenv())
-OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
-GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY")
-GROQ_API_KEY = os.getenv("GROQ_API_KEY")
+# #how to use the llm
+# response=llm.invoke("who is the goat of football? in less than 20 words")
+# print(f"my response is :{response}")
 
-print("API Keys loaded successfully.")
-print(f"OpenAI API Key: {OPENAI_API_KEY}")
-print(f"Google API Key: {GOOGLE_API_KEY}")
-print(f"GROQ API Key: {GROQ_API_KEY}")
-
-#step 2 : CONECTING LLM
-llm = GoogleGenerativeAI(model="gemini-2.5-pro", temperature=0.7, api_key=GOOGLE_API_KEY)
-res=llm.invoke("signed a balled of langchain")
-print(f"Response: {res}")
+# #prompt=> "programming language for llms"
 
 
-#streaming........
 
-for part in llm.stream("please, with statistics, explain who is better, messi or ronaldo?"):
-    print(part, end="", flush=True)
+
+
+#part two using load_google_chat_model 
+from config import  load_google_chat_model
+
+llm=load_google_chat_model()
+print(f"my llm model is:{llm}")
+
+#how to use the llm
+response=llm.invoke("who is the goat of football? in less than 20 words")
+print(f"my response is :{response}")
+
+
+#prompt=> "programming language for llms"
