@@ -87,13 +87,6 @@ for art in articles:
         print("⚠️ Parsing failed! Raw response:", response)
         print(f"Error: {e}")
 
-# Step 6: Save results
-# with open("enhanced_news.json", "w", encoding="utf-8") as f:
-#     json.dump(enhanced_news, f, indent=4, ensure_ascii=False)
-
-# print("🎉 All news saved to enhanced_news.json")
-
-import os
 
 filename = "enhanced_news.json"
 

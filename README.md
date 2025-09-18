@@ -1,4 +1,4 @@
-<!-- # Exercises for GenAI Developers
+# Exercises for GenAI Developers
 
 ![Generated Image September 04, 2025 - 6_56AM](https://github.com/user-attachments/assets/4a631363-8831-4cfe-8bdb-2526e64322b0)
 
@@ -578,4 +578,4 @@ Consider exploring:
 
 ---
 
-**Start your journey with Exercise 1 and build your GenAI development skills step by step.** -->
+**Start your journey with Exercise 1 and build your GenAI development skills step by step.**

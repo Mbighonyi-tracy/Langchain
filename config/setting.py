@@ -141,6 +141,3 @@ def newsContext(country):
     pprint(response) # PRINT DATA IN A FORMATED MANNER
     return response
 
-
-# newsContext(country="Cameroon")
-
